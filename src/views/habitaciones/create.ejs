@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agregar Habitación</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .actions {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .button-secondary {
+            background-color: #95a5a6;
+            margin-left: 10px;
+        }
+
+        .button-secondary:hover {
+            background-color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Agregar Nueva habitación</h1>
+    </div>
+
+    <div class="main-container">
+        <div class="container">
+            <form action="/habitaciones" method="POST">
+                <div class="form-group">
+                    <label for="tipodehabitacion">Tipo de habitación:</label>
+                    <input type="text" id="tipodehabitacion" name="tipodehabitacion" required>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="button">Guardar habitación</button>
+                    <a href="/habitaciones" class="button button-secondary">Cancelar</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
